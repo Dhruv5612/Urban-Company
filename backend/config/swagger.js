@@ -1,8 +1,5 @@
-import swaggerJsdoc from 'swagger-jsdoc'
-
-const spec = swaggerJsdoc({
-  definition: {
-    openapi: '3.0.0',
+const spec = {
+  openapi: '3.0.0',
     info: {
       title: 'UrbanClone API',
       version: '1.0.0',
@@ -812,8 +809,6 @@ const spec = swaggerJsdoc({
         },
       },
     },
-  },
-  apis: [],
-})
+}
 
 export default spec
